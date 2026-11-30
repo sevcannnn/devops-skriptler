@@ -1,4 +1,4 @@
-DevOps Skriptlər
+# Server yoxlama skriptleri
 
  Sevcan İsgəndərova
 
