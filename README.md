@@ -1,4 +1,4 @@
-DevOps Skriptlər
+# sirketin devops aletleri
 
  Sevcan İsgəndərova
 
