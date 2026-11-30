@@ -8,3 +8,5 @@ Bu repozitoriyada aşağıdakı Bash skriptləri yerləşir:
 - `salam2.sh` — salamlama skripti
 - `serverler.sh` — serverlərin vəziyyətini yoxlayır
 - `yedek.sh` — faylların ehtiyat nüsxəsini (backup) yaradır
+- `vaxt.sh` : Tarix ve isleme muddeti melumati 
+- `disk.sh` : Disk istifadesi melumati 
