@@ -1,4 +1,9 @@
+# server yoxlama skriptleri- sirketin devops aletleri
+<<<<<<< HEAD
 # sirketin devops aletleri
+=======
+# Server yoxlama skriptleri
+>>>>>>> basliq
 
  Sevcan İsgəndərova
 
