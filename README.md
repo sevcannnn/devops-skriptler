@@ -28,3 +28,4 @@ cd devops-skriptler
 Skripti işə salmaq:
 chmod +x vaxt.sh
 ./vaxt.sh
+ firuze2006 terefinden elave edilen qeyd
