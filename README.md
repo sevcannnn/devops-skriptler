@@ -1,4 +1,4 @@
-# server yoxlama skriptleri- sirketin devops aletleri
+ -- # server yoxlama skriptleri- sirketin devops aletleri
 <<<<<<< HEAD
 # sirketin devops aletleri
 =======
@@ -15,3 +15,16 @@ Bu repozitoriyada aşağıdakı Bash skriptləri yerləşir:
 - `yedek.sh` — faylların ehtiyat nüsxəsini (backup) yaradır
 - `vaxt.sh` : Tarix ve isleme muddeti melumati 
 - `disk.sh` : Disk istifadesi melumati 
+
+
+
+
+## İstifadə
+
+Repozitoriyanı klonlamaq:
+git clone https://github.com/sevcannnn/devops-skriptler.git
+cd devops-skriptler
+
+Skripti işə salmaq:
+chmod +x vaxt.sh
+./vaxt.sh
